@@ -27,5 +27,5 @@ s="+919927488647"
 print(s[3:])
 s="python"
 print(f"'{s[-2:-6]}'")
-
+print("Generated from terminal")
 
