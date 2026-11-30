@@ -57,6 +57,16 @@ print(l1.index([4,5]))
 l2=l1.copy()
 print(l2)
 print(l1)
-l2[0]=4
+l1[0]=4
+print(l1)
 print(l2)
+
+l1=[1,2,3]
+l2=l1
+print(id(l1),id(l2)) #Same Ids if copy() not used
+l1[0]=5
+print(l1)
+print(l2)
+
+l1=list(range(50))
 print(l1)
