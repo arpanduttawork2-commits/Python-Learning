@@ -36,3 +36,6 @@ def func3():
     print(x)
 func3()
 print(x)
+
+
+
