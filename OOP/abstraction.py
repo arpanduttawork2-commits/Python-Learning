@@ -31,4 +31,6 @@ c=Customer()
 c.login()
 s=Seller()
 s.login()
+u=User()
+u.login()
 
